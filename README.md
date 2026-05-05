@@ -8,7 +8,7 @@ Haldia Institute of Technology | B.Tech CSE (8.18 CGPA)
 ## 🛡️ Featured Project: PhishGuard AI
 I recently developed and deployed an AI-driven security system . It uses deep learning to detect phishing threats in real-time.
 
-🚀 **[View Live App](https://123sudipta-phishguard-ai.hf.space)** | 📁 **[Source Code](https://github.com/sudiptakhutia74-art/PhishGuard-AI)**
+🚀 **[View Live App](https://phishguard-ai-home.hf.space)** | 📁 **[Source Code](https://github.com/sudiptakhutia74-art/PhishGuard-AI)**
 
 ---
 
