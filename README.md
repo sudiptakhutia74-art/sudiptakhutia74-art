@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Sudipta Khutia!
 
 ### 🎓 Computer Science & Engineering Student | AI & Cybersecurity Enthusiast
-Haldia Institute of Technology | B.Tech CSE (8.266 CGPA)
+Haldia Institute of Technology | B.Tech CSE (8.35 CGPA)
 
 ---
 
